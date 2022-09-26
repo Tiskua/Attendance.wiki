@@ -13,11 +13,12 @@ If you do not already have a google sheet for the attendance you are going to ne
 ![Screenshot (15)](https://user-images.githubusercontent.com/93836379/192177536-76b6c9e0-c661-48bc-affe-077190b3eefb.jpg)
 
 # Share the Google Spreadsheet
-After you link the Google Forms to the Google Spreadsheet you have to share the Google Spreadsheet to a specific email (It is the email of the google API key; I have email). 
+After you link the Google Forms to the Google Spreadsheet you have to share the Google Spreadsheet to a specific email (It is the email of the google API key; I have the email). 
 
 ![Screenshot (17)](https://user-images.githubusercontent.com/93836379/192177537-049e3250-8ce0-4f9d-be11-4481e41df6fe.jpg)
 
 # Link SpreadSheet to Program
+The first thing you will need to do after setting up the Google Forms and the Google sheet is to link the Google Sheet to the program. To do that you need to copy the URL of the Google Sheet, and then paste it where it says **Google SpreadSheet Link**. Then click **Update**. The window should close and open back up again. If it does not then just open the settings menu again. 
 
 # Edit Period List
 The program has some default periods, but typically you will probably want to change them. To edit periods press the **Edit** button. To add more periods type a comma and then *Period (#)*. The '#' can be a number (ex. 5) or a string (ex. 5-6). To remove a period just remove the comma and **Period (#)**. Once you are done make sure to click **Ok**
