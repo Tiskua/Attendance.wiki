@@ -20,12 +20,19 @@ After you link the Google Forms to the Google Spreadsheet you have to share the 
 # Link SpreadSheet to Program
 
 # Edit Period List
-The program has some default periods, but typically you will probably want to change them. To add more periods type a comma and then *Period (#)*. The '#' can be a number or a string (ex. 5-6). To remove a period just remove the comma and **Period (#)**
+The program has some default periods, but typically you will probably want to change them. To edit periods press the **Edit** button. To add more periods type a comma and then *Period (#)*. The '#' can be a number (ex. 5) or a string (ex. 5-6). To remove a period just remove the comma and **Period (#)**. Once you are done make sure to click **Ok**
 
-
-
-![Screenshot (20)](https://user-images.githubusercontent.com/93836379/192177538-c423475a-0fc0-4f5a-a872-00cae2407fc4.jpg)
 ![Screenshot (21)](https://user-images.githubusercontent.com/93836379/192177539-3df6f027-22a1-4a43-8943-54fe4f1c8be4.jpg)
-![Screenshot (24)](https://user-images.githubusercontent.com/93836379/192177540-3b953da1-d7ab-4575-919e-3925bc0b1041.jpg)
+
+# Edit Each Period
+Once you have finished setting up all of your periods, you need to link one of the Google Sheets to the period. To do this you need to select which period you want, by clicking one of the listed periods (Period ...). 
+
+Then you need to select one of the listed Google Sheets in the drop-down menu. Make sure that the Google Sheet you select and Google Form, and Period all match up.  
 ![Screenshot (25)](https://user-images.githubusercontent.com/93836379/192177542-f10f3540-ee4a-4396-9155-a5f2926a65bd.jpg)
-![Screenshot (6)](https://user-images.githubusercontent.com/93836379/192177543-f87e908b-a3a6-4f25-8b85-91abd31bcef2.jpg)
+
+
+Once you select the correct google form make sure to click **Apply**. Do these steps for each of the periods you have.
+
+![Screenshot (24)](https://user-images.githubusercontent.com/93836379/192177540-3b953da1-d7ab-4575-919e-3925bc0b1041.jpg)
+
+Now you have finished setting up the program. You will probably never have to touch these settings again unless you want to add or remove a period.
