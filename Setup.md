@@ -17,6 +17,12 @@ After you link the Google Forms to the Google Spreadsheet you have to share the 
 
 ![Screenshot (17)](https://user-images.githubusercontent.com/93836379/192177537-049e3250-8ce0-4f9d-be11-4481e41df6fe.jpg)
 
+# Link SpreadSheet to Program
+
+# Edit Period List
+The program has some default periods, but typically you will probably want to change them. To add more periods type a comma and then *Period (#)*. The '#' can be a number or a string (ex. 5-6). To remove a period just remove the comma and **Period (#)**
+
+
 
 ![Screenshot (20)](https://user-images.githubusercontent.com/93836379/192177538-c423475a-0fc0-4f5a-a872-00cae2407fc4.jpg)
 ![Screenshot (21)](https://user-images.githubusercontent.com/93836379/192177539-3df6f027-22a1-4a43-8943-54fe4f1c8be4.jpg)
