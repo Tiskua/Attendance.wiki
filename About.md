@@ -1,5 +1,17 @@
-# About
-dfkjhsijkfhooisdfghdghj
+# Description
+
+This is program is meant to help taking attendance easier. This can used on any size of class, but is mainly meant for larger classes where it takes a while to take attendance. I made this project for my school, so **DO NOT THINK THIS PROJECT WILL WORK FOR YOU**. 
+
+# How to Use
+All you have to do to see the attendance is to select the period, the day, and the attendance sheet. The attendance sheet only needs to be changed/selected once per day. You can do that by clicking the **Select Absent Sheet** Button.
+
+Once you have selected the day, period, and absent sheet, click the ** Get Attendance** Button. This will show a menu of the attendance. **Each student are is color coded:**
+* **Green**: They are currently present
+* **Red**: They are marked absent on the absent sheet
+* **Blue**: They are not present and are not on the absent sheet
+* **Purple**: They are present but have also signed in
+* **Wrong**: They are not meant to be in that class
+
 
 ![Screenshot (8)](https://user-images.githubusercontent.com/93836379/192177400-30a31025-91eb-4b7b-b323-29587fc36e23.png)
 ![Screenshot (11)](https://user-images.githubusercontent.com/93836379/192177404-94cfdaba-8a29-4de9-bfef-77dae69a6985.png)
