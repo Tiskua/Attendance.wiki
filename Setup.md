@@ -29,8 +29,8 @@ The program has some default periods, but typically you will probably want to ch
 Once you have finished setting up all of your periods, you need to link one of the Google Sheets to the period. To do this you need to select which period you want, by clicking one of the listed periods (Period ...). 
 
 Then you need to select one of the listed Google Sheets in the drop-down menu. Make sure that the Google Sheet you select and Google Form, and Period all match up.  
-![Screenshot (25)](https://user-images.githubusercontent.com/93836379/192177542-f10f3540-ee4a-4396-9155-a5f2926a65bd.jpg)
 
+![Screenshot (25)](https://user-images.githubusercontent.com/93836379/192177542-f10f3540-ee4a-4396-9155-a5f2926a65bd.jpg)
 
 Once you select the correct google form make sure to click **Apply**. Do these steps for each of the periods you have.
 
