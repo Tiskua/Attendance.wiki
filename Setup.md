@@ -20,6 +20,8 @@ After you link the Google Forms to the Google Spreadsheet you have to share the 
 # Link SpreadSheet to Program
 The first thing you will need to do after setting up the Google Forms and the Google sheet is to link the Google Sheet to the program. To do that you need to copy the URL of the Google Sheet, and then paste it where it says **Google SpreadSheet Link**. Then click **Update**. The window should close and open back up again. If it does not then just open the settings menu again. 
 
+![Screenshot (26)](https://user-images.githubusercontent.com/93836379/192407452-b7c13f8c-92db-4726-b69c-e0b584c985af.jpg)
+
 # Edit Period List
 The program has some default periods, but typically you will probably want to change them. To edit periods press the **Edit** button. To add more periods type a comma and then *Period (#)*. The '#' can be a number (ex. 5) or a string (ex. 5-6). To remove a period just remove the comma and **Period (#)**. Once you are done make sure to click **Ok**
 
