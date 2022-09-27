@@ -8,7 +8,7 @@ To add a student, fill in the student's first name, last name, the period that t
 
 To remove a student, fill in the student's first name, last name, period, and day. Again, make sure to use *1,2,1-2* for the day field. Then click **Remove the Student**
 
-To search for a student, fill in the student's first and last name. Then press the **Find the Student**. This will display the student's first and last name, and the period and day they are in. It will display all the classes that they are in.
+To search for a student, fill in the student's first and last name. Then press the **Find the Student**. This will display the student's first and last name, and the period and day they are in. This will show for all the classes they are in
 
 
 
