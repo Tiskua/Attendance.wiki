@@ -17,3 +17,8 @@ Once the day, period, and absent sheet are selected, click the ** Get Attendance
 This is what the menu will look like.
 ![Screenshot (8)](https://user-images.githubusercontent.com/93836379/192177400-30a31025-91eb-4b7b-b323-29587fc36e23.png)
 
+#Clear Form
+After each day you will have to clear the Google Form responses. To do this go to the **Responses** section and then click the three dots (Next to the Google Sheets icon). Click **Delete all responses** and then press **on**. The Google Sheet should automatically clear after each day.
+
+
+
