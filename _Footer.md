@@ -1,1 +1,1 @@
-This project was designed for the intention of my school. This project may work for your school, but it might not. This was a fun project that I wanted to do to help some of my teachers take attendance who have very large classes.
+This project was designed with the intention of my school's absent system. This project may work for your school, but it might not. This was a fun project that I wanted to do to help some of my teachers take attendance who have very large classes.
